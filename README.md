@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Financial-Document-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Financial-Document-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Financial-Document-Management?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Financial-Document-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Financial-Document-Management?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -61,66 +61,66 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count descending.*
+*Sorted by GitHub Stars_Count descending.*
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="GitHub stars"></a>  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="GitHub_Stars"></a>  
   Self-hostable workflow automation engine connecting incoming invoice emails/folders to `Docling` / Vision LLM line-item extraction, `Paperless-ngx` archiving, `Documenso` approvals, and `ERPNext` bill creation.
 
-- **[Stirling-PDF (`Stirling-Tools/Stirling-PDF`)](https://github.com/Stirling-Tools/Stirling-PDF)** <a href="https://github.com/Stirling-Tools/Stirling-PDF/stargazers"><img src="https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white" alt="GitHub stars"></a>  
+- **[Stirling-PDF (`Stirling-Tools/Stirling-PDF`)](https://github.com/Stirling-Tools/Stirling-PDF)** <a href="https://github.com/Stirling-Tools/Stirling-PDF/stargazers"><img src="https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white" alt="GitHub_Stars"></a>  
   Locally hosted web-based PDF manipulation suite supporting merging, splitting, OCR, redaction, watermarking, and PDF/A conversion for financial and audit-ready documents.
 
-- **[PaddleOCR (`PaddlePaddle/PaddleOCR`)](https://github.com/PaddlePaddle/PaddleOCR)** <a href="https://github.com/PaddlePaddle/PaddleOCR/stargazers"><img src="https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social&color=white" alt="GitHub stars"></a>  
+- **[PaddleOCR (`PaddlePaddle/PaddleOCR`)](https://github.com/PaddlePaddle/PaddleOCR)** <a href="https://github.com/PaddlePaddle/PaddleOCR/stargazers"><img src="https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social&color=white" alt="GitHub_Stars"></a>  
   Multilingual OCR and document structure analysis toolkit (PP-Structure) widely used for extracting tables, line items, and key-value pairs from invoices, receipts, and bank statements.
 
-- **[Docling (`docling-project/docling`)](https://github.com/docling-project/docling)** <a href="https://github.com/docling-project/docling/stargazers"><img src="https://img.shields.io/github/stars/docling-project/docling?style=social&color=white" alt="GitHub stars"></a>  
+- **[Docling (`docling-project/docling`)](https://github.com/docling-project/docling)** <a href="https://github.com/docling-project/docling/stargazers"><img src="https://img.shields.io/github/stars/docling-project/docling?style=social&color=white" alt="GitHub_Stars"></a>  
   AI-ready document parsing library converting complex PDFs, scanned invoices, and financial reports into structured Markdown and JSON with layout and table preservation.
 
-- **[MinIO (`minio/minio`)](https://github.com/minio/minio)** <a href="https://github.com/minio/minio/stargazers"><img src="https://img.shields.io/github/stars/minio/minio?style=social&color=white" alt="GitHub stars"></a>  
+- **[MinIO (`minio/minio`)](https://github.com/minio/minio)** <a href="https://github.com/minio/minio/stargazers"><img src="https://img.shields.io/github/stars/minio/minio?style=social&color=white" alt="GitHub_Stars"></a>  
   High-performance S3-compatible object storage featuring Object Lock (WORM) immutability and legal hold controls for statutory financial record retention.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="GitHub stars"></a>  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="GitHub_Stars"></a>  
   Flagship self-hosted open-source document management system featuring automated email/scanner intake, Tesseract OCR, machine-learning auto-tagging for vendors/correspondents, Archive Serial Numbers (ASN), and instant full-text search.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub stars"></a>  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub_Stars"></a>  
   Comprehensive open-source ERP attaching uploaded vendor bills, purchase orders, and e-invoices directly to double-entry General Ledger vouchers for one-click audit inspection.
 
-- **[Restic (`restic/restic`)](https://github.com/restic/restic)** <a href="https://github.com/restic/restic/stargazers"><img src="https://img.shields.io/github/stars/restic/restic?style=social&color=white" alt="GitHub stars"></a>  
+- **[Restic (`restic/restic`)](https://github.com/restic/restic)** <a href="https://github.com/restic/restic/stargazers"><img src="https://img.shields.io/github/stars/restic/restic?style=social&color=white" alt="GitHub_Stars"></a>  
   Fast, encrypted, deduplicated backup tool for securing self-hosted financial document repositories and databases to S3/WORM-capable object storage.
 
-- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** <a href="https://github.com/nextcloud/server/stargazers"><img src="https://img.shields.io/github/stars/nextcloud/server?style=social&color=white" alt="GitHub stars"></a>  
+- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** <a href="https://github.com/nextcloud/server/stargazers"><img src="https://img.shields.io/github/stars/nextcloud/server?style=social&color=white" alt="GitHub_Stars"></a>  
   Premier self-hosted open-source Box, Dropbox, and Google Drive alternative uniting enterprise file sync/share, Collabora/OnlyOffice document editing, automated retention tags, and end-to-end encryption.
 
-- **[OCRmyPDF (`ocrmypdf/OCRmyPDF`)](https://github.com/ocrmypdf/OCRmyPDF)** <a href="https://github.com/ocrmypdf/OCRmyPDF/stargazers"><img src="https://img.shields.io/github/stars/ocrmypdf/OCRmyPDF?style=social&color=white" alt="GitHub stars"></a>  
+- **[OCRmyPDF (`ocrmypdf/OCRmyPDF`)](https://github.com/ocrmypdf/OCRmyPDF)** <a href="https://github.com/ocrmypdf/OCRmyPDF/stargazers"><img src="https://img.shields.io/github/stars/ocrmypdf/OCRmyPDF?style=social&color=white" alt="GitHub_Stars"></a>  
   Command-line tool and pipeline adding an accurate, searchable OCR text layer to scanned PDFs while generating archival-grade PDF/A files.
 
-- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** <a href="https://github.com/docusealco/docuseal/stargazers"><img src="https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white" alt="GitHub stars"></a>  
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** <a href="https://github.com/docusealco/docuseal/stargazers"><img src="https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white" alt="GitHub_Stars"></a>  
   Fast, mobile-friendly open-source document signing and PDF form-filling platform written in Ruby on Rails supporting multi-party workflows, cryptographic signatures, and webhook notifications.
 
-- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** <a href="https://github.com/documenso/documenso/stargazers"><img src="https://img.shields.io/github/stars/documenso/documenso?style=social&color=white" alt="GitHub stars"></a>  
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** <a href="https://github.com/documenso/documenso/stargazers"><img src="https://img.shields.io/github/stars/documenso/documenso?style=social&color=white" alt="GitHub_Stars"></a>  
   Leading self-hostable open-source DocuSign and PandaDoc alternative built with TypeScript and Next.js providing cryptographic PDF signing, tamper-evident audit certificates, templates, and REST APIs.
 
-- **[Seafile (`haiwen/seafile`)](https://github.com/haiwen/seafile)** <a href="https://github.com/haiwen/seafile/stargazers"><img src="https://img.shields.io/github/stars/haiwen/seafile?style=social&color=white" alt="GitHub stars"></a>  
+- **[Seafile (`haiwen/seafile`)](https://github.com/haiwen/seafile)** <a href="https://github.com/haiwen/seafile/stargazers"><img src="https://img.shields.io/github/stars/haiwen/seafile?style=social&color=white" alt="GitHub_Stars"></a>  
   High-speed, reliable open-source enterprise file sync and share platform featuring Git-like snapshot libraries, client-side zero-knowledge library encryption, and granular folder permissions.
 
-- **[Kopia (`kopia/kopia`)](https://github.com/kopia/kopia)** <a href="https://github.com/kopia/kopia/stargazers"><img src="https://img.shields.io/github/stars/kopia/kopia?style=social&color=white" alt="GitHub stars"></a>  
+- **[Kopia (`kopia/kopia`)](https://github.com/kopia/kopia)** <a href="https://github.com/kopia/kopia/stargazers"><img src="https://img.shields.io/github/stars/kopia/kopia?style=social&color=white" alt="GitHub_Stars"></a>  
   Cross-platform encrypted backup and snapshot tool with retention policies and cloud/S3 storage support for financial document archives.
 
-- **[Gotenberg (`gotenberg/gotenberg`)](https://github.com/gotenberg/gotenberg)** <a href="https://github.com/gotenberg/gotenberg/stargazers"><img src="https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white" alt="GitHub stars"></a>  
+- **[Gotenberg (`gotenberg/gotenberg`)](https://github.com/gotenberg/gotenberg)** <a href="https://github.com/gotenberg/gotenberg/stargazers"><img src="https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white" alt="GitHub_Stars"></a>  
   Docker-powered stateless API converting HTML, Markdown, and Office documents into standardized, archival-grade PDF/A invoices and financial statements.
 
-- **[OpenSign (`OpenSignLabs/OpenSign`)](https://github.com/OpenSignLabs/OpenSign)** <a href="https://github.com/OpenSignLabs/OpenSign/stargazers"><img src="https://img.shields.io/github/stars/OpenSignLabs/OpenSign?style=social&color=white" alt="GitHub stars"></a>  
+- **[OpenSign (`OpenSignLabs/OpenSign`)](https://github.com/OpenSignLabs/OpenSign)** <a href="https://github.com/OpenSignLabs/OpenSign/stargazers"><img src="https://img.shields.io/github/stars/OpenSignLabs/OpenSign?style=social&color=white" alt="GitHub_Stars"></a>  
   Free, self-hostable open-source electronic signature solution offering legally verifiable PDF signing, completion certificates, and team templates.
 
-- **[Teedy (`sismics/docs`)](https://github.com/sismics/docs)** <a href="https://github.com/sismics/docs/stargazers"><img src="https://img.shields.io/github/stars/sismics/docs?style=social&color=white" alt="GitHub stars"></a>  
+- **[Teedy (`sismics/docs`)](https://github.com/sismics/docs)** <a href="https://github.com/sismics/docs/stargazers"><img src="https://img.shields.io/github/stars/sismics/docs?style=social&color=white" alt="GitHub_Stars"></a>  
   Lightweight, open-source document management system with full-text OCR search, workflow routing, and multi-user permissions.
 
-- **[OwnCloud Infinite Scale (`owncloud/ocis`)](https://github.com/owncloud/ocis)** <a href="https://github.com/owncloud/ocis/stargazers"><img src="https://img.shields.io/github/stars/owncloud/ocis?style=social&color=white" alt="GitHub stars"></a>  
+- **[OwnCloud Infinite Scale (`owncloud/ocis`)](https://github.com/owncloud/ocis)** <a href="https://github.com/owncloud/ocis/stargazers"><img src="https://img.shields.io/github/stars/owncloud/ocis?style=social&color=white" alt="GitHub_Stars"></a>  
   Modern, high-performance open-source enterprise file platform written in Go using microservices and zero-database metadata storage for high-concurrency corporate document repositories.
 
-- **[OpenContracts (`JSv4/OpenContracts`)](https://github.com/JSv4/OpenContracts)** <a href="https://github.com/JSv4/OpenContracts/stargazers"><img src="https://img.shields.io/github/stars/JSv4/OpenContracts?style=social&color=white" alt="GitHub stars"></a>  
+- **[OpenContracts (`JSv4/OpenContracts`)](https://github.com/JSv4/OpenContracts)** <a href="https://github.com/JSv4/OpenContracts/stargazers"><img src="https://img.shields.io/github/stars/JSv4/OpenContracts?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source enterprise document analytics and contract review platform combining layout-aware PDF parsing, vector search, and structured metadata extraction for financial agreements.
 
-- **[Alfresco Community Edition (`Alfresco/alfresco-community-repo`)](https://github.com/Alfresco/alfresco-community-repo)** <a href="https://github.com/Alfresco/alfresco-community-repo/stargazers"><img src="https://img.shields.io/github/stars/Alfresco/alfresco-community-repo?style=social&color=white" alt="GitHub stars"></a>  
+- **[Alfresco Community Edition (`Alfresco/alfresco-community-repo`)](https://github.com/Alfresco/alfresco-community-repo)** <a href="https://github.com/Alfresco/alfresco-community-repo/stargazers"><img src="https://img.shields.io/github/stars/Alfresco/alfresco-community-repo?style=social&color=white" alt="GitHub_Stars"></a>  
   Mature, enterprise-scale open-source Enterprise Content Management (ECM) platform offering CMIS APIs, BPMN workflow routing, and records governance.
 
 - **[Mayan EDMS (`mayan-edms/Mayan-EDMS`)](https://gitlab.com/mayan-edms/mayan-edms)** *(Hosted on GitLab)*  
