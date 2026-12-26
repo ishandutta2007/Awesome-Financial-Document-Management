@@ -6,6 +6,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Financial-Document-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Financial-Document-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Financial-Document-Management?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 💼 Awesome Financial Document Management
@@ -132,6 +133,16 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 1. Fork this repository.
 2. Add or update an entry in the appropriate section (maintaining the sort order).
 3. Open a Pull Request with a brief summary of your changes.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Financial-Document-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Financial-Document-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for visiting and using this curated list! If you find it helpful, please consider **starring** ⭐, **forking** 🍴, and **sharing** 🔗 this repository with your network.
+
+If you'd like to support ongoing maintenance and curation, you can also [buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007) ☕.
 
 ## ⚠️ Disclaimer
 
