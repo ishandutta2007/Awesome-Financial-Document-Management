@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Files & Document Management](https://xero.com)**  
-
-  Built-in cloud document inbox and file storage attached directly to Xero bills, invoices, bank transactions, and fixed-asset records for instant audit trail retrieval.
-
-
-
-- **[Dext Prepare (formerly Receipt Bank)](https://dext.com)**  
-
-  AI-powered bookkeeping automation and receipt/invoice OCR platform extracting line-item data from bills, receipts, and bank statements into Xero, QuickBooks, and Sage.
-
-
-
-- **[Hubdoc (by Xero)](https://hubdoc.com)**  
-
-  Automated financial document collection and data-capture tool fetching recurring vendor bills and bank statements and syncing coded transactions directly into accounting ledgers.
-
-
-
-- **[DocuWare](https://docuware.com)**  
-
-  Enterprise Document Management System (EDMS) and workflow automation cloud specializing in Accounts Payable invoice processing, intelligent indexing, and tamper-evident archiving.
-
-
-
-- **[Laserfiche](https://laserfiche.com)**  
-
-  Enterprise Content Management (ECM) and business process automation platform featuring records retention governance, OCR capture, and financial compliance workflows.
-
-
-
-- **[PandaDoc](https://pandadoc.com)**  
-
-  All-in-one document workflow, proposal, CPQ quoting, and legally binding e-signature platform with native CRM and payment gateway integrations.
-
-
-
-- **[DocuSign (Intelligent Agreement Management)](https://docusign.com)**  
-
-  Industry-benchmark electronic signature and Contract Lifecycle Management (CLM) platform providing cryptographic audit certificates, identity verification, and automated approval routing.
-
-
-
-- **[Box Enterprise](https://box.com)**  
-
-  Enterprise cloud content management platform featuring Box Shield security, Box Governance WORM retention, Box Sign e-signatures, and Box AI document intelligence.
-
-
-
-- **[Dropbox Business](https://dropbox.com)**  
-
-  Cloud file storage, team collaboration, and document workflow suite uniting high-speed file sync, Dropbox Sign (HelloSign), DocSend analytics, and granular admin permissions.
-
-
-
-- **[Google Drive (Google Workspace)](https://google.com)**  
-
-  Ubiquitous cloud file storage and real-time collaborative office suite backed by Google Vault retention policies, eDiscovery, and enterprise DLP controls.
+| Product | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Xero Files & Document Management](https://xero.com)** | Built-in cloud document inbox and file storage attached directly to Xero bills, invoices, bank transactions, and fixed-asset records for instant audit trail retrieval. | **$25/month** (Early/Starter plan, up to 20 invoices/quotes & 5–10 bills/mo) | **30-day free trial** (no credit card required; full platform access, unlimited users; converts to read-only after 30 days) |
+| **[Dext Prepare (formerly Receipt Bank)](https://dext.com)** | AI-powered bookkeeping automation and receipt/invoice OCR platform extracting line-item data from bills, receipts, and bank statements into Xero, QuickBooks, and Sage. | **$25.21/month** billed annually (~$31.50/mo monthly; up to 5 users, 250 docs/mo) | **14-day free trial** (no credit card required; full extraction access during trial; account pauses after 14 days) |
+| **[Hubdoc (by Xero)](https://hubdoc.com)** | Automated financial document collection and data-capture tool fetching recurring vendor bills and bank statements and syncing coded transactions directly into accounting ledgers. | **$12/month** standalone (or **$0** included with paid Xero business plans) | **30-day free trial** (no credit card required; unlimited document capture and storage during trial) |
+| **[DocuWare](https://docuware.com)** | Enterprise Document Management System (EDMS) and workflow automation cloud specializing in Accounts Payable invoice processing, intelligent indexing, and tamper-evident archiving. | **$25–$30+/user/month** (Cloud packages typically require a 4-user minimum) | **Free demo-driven trial** (provisioned via authorized partner; no permanent free tier) |
+| **[Laserfiche](https://laserfiche.com)** | Enterprise Content Management (ECM) and business process automation platform featuring records retention governance, OCR capture, and financial compliance workflows. | **$73/user/month** (Cloud Professional, 5-user min; billed annually) | **45-day free trial** (available for Laserfiche Cloud via authorized solution providers; no permanent free tier) |
+| **[PandaDoc](https://pandadoc.com)** | All-in-one document workflow, proposal, CPQ quoting, and legally binding e-signature platform with native CRM and payment gateway integrations. | **$19/seat/month** billed annually ($35/mo monthly; Starter plan) | **Free eSign tier ($0/mo):** 5 documents/month, max 2 recipients/doc, 5 reusable templates. **Paid trial:** up to 50 documents & 5 recipients/doc |
+| **[DocuSign (Intelligent Agreement Management)](https://docusign.com)** | Industry-benchmark electronic signature and Contract Lifecycle Management (CLM) platform providing cryptographic audit certificates, identity verification, and automated approval routing. | **$10/month** billed annually ($15/mo monthly; Personal plan, 1 user) | **14-day free trial** (capped at ~5 envelopes total; signing received docs is always free, but sending requires a paid plan after trial) |
+| **[Box Enterprise](https://box.com)** | Enterprise cloud content management platform featuring Box Shield security, Box Governance WORM retention, Box Sign e-signatures, and Box AI document intelligence. | **$5–$7/user/month** (Business Starter, 3-user min, 100 GB storage; Enterprise from $35/user/mo) | **Free Individual plan ($0/mo):** 10 GB storage, 250 MB max file upload. **Business plans:** **14-day free trial** |
+| **[Dropbox Business](https://dropbox.com)** | Cloud file storage, team collaboration, and document workflow suite uniting high-speed file sync, Dropbox Sign (HelloSign), DocSend analytics, and granular admin permissions. | **$15/user/month** billed annually ($18/user/mo monthly; Standard plan, 3 TB pooled storage) | **Free Basic plan ($0/mo):** 2 GB storage. **Business plans:** **30-day free trial** (credit card required) |
+| **[Google Drive (Google Workspace)](https://google.com)** | Ubiquitous cloud file storage and real-time collaborative office suite backed by Google Vault retention policies, eDiscovery, and enterprise DLP controls. | **$7/user/month** billed annually ($8.40/user/mo flexible; Business Starter, 30 GB/user) | **Free Personal plan ($0/mo):** 15 GB storage shared across Drive, Gmail & Photos. **Workspace:** **14-day free trial** |
 
 
 
